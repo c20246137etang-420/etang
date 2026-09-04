@@ -1,83 +1,33 @@
-body {
-    text-align: center;
+p {
+    color: red;
+    color: fuchsia;
 }
 
-ul {
-    list-style: none;
+h2 {
+    color: blue;
+    color: darkolivegreen;
+    text-decoration: underline;
 }
 
-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-left: 50px;
-    margin-right: 50px;
-}
 
-nav ul {
-    display: flex;
-    gap: 20px;
-    padding: 0;
-    margin: 0;
-}
 
-main {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 30px;
-    padding: 50px;
-    margin: 50px;
-}
-
-main section {
-    flex: 1;
-    min-width: 280px;
-    border: 2px solid black;
-    padding: 20px
-}
-
-form {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
-
-@media (max-width: 600px) {
-    nav {
-        flex-direction: column;
-        gap: 15px;
-    }
-}
-
-nav ul {
-    flex-direction: column;
-    text-align: center;
-}
-
-main {
-    padding: 15px;
-    margin: 10px;
-    gap: 20px;
-}
-
-main section {
-    flex: 1 1 100%;
-    min-width: 0;
-    padding: 15px;
-}
-
-h1 {
-    front-size: 75px;
+.Projects {
+    color: pink;
     color: red;
 }
 
-span {
-    color: green;
+#Services {
+    color: blue;
+.Services {
+    color: chocolate;
 }
 
-@media (max-width: 768px) {
-    h1 {
-        font-size: 48px;
-        color: blue;
-    }
+body {
+@@ -25,6 +25,6 @@ ul {
+    list-style: none;
+}
+
+#contact {
+.contact {
+    color: violet;
 }
